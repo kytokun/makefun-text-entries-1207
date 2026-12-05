@@ -26,7 +26,7 @@ function assertLength(text: string, limit: number): void {
 }
 
 function readEntry(): string {
-  return "Sorry I'm late — Dave called 26 degrees 'ambient', and I had to file a climate complaint with HR before I could sit down.";
+  return "Sorry I'm late — Dave called 26 degrees 'ambient', and I filed a climate complaint with HR before I could sit down.";
 }
 
 function main(): void {
