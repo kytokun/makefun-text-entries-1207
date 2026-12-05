@@ -13,8 +13,8 @@ const OUT_DIR = "/output";
 const OUT_FILE = "entry.txt";
 
 const ENTRY =
-  "You keep the food coming, but the bathroom door stays shut and you " +
-  "sleep through my 3am zoomies. Probation, human.";
+  "I audited your lap: always open, badly heated, never booked. " +
+  "You are a bad sofa, and I am keeping you anyway.";
 
 function assertNonEmpty(text: string): void {
   if (text.trim().length === 0) {

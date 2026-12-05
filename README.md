@@ -8,9 +8,9 @@ One text answer per make.fun bounty. `main.ts` writes it to `/output/entry.txt`.
 
 ## Entry
 
-A cat's performance review of its human, at 114 characters: the food keeps
-coming, but the bathroom door stays shut and the 3am zoomies go unapplauded.
-Verdict: probation.
+A cat's performance review of its human, 109 characters: the lap is always
+open, badly heated and never booked, so the verdict lands on the furniture
+rather than the food bowl.
 
 ```sh
 npx -y tsx main.ts
