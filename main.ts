@@ -2,20 +2,19 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Bounty: u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40
- * "One Line Only: The Late-for-Work Excuse Contest"
+ * Bounty: u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af
+ * "One Line Only: Your Cat's Honest Review of You"
  * Gate: /output/entry.txt, one UTF-8 line, 1 to 120 characters.
- * Judge: pairwise. The line has to sound like something said at the office
- * door, carry one concrete detail, and land a twist instead of a traffic
- * story. The thermostat is real; the escalation to HR is the joke.
+ * Judge: pairwise. The voice has to be a cat sizing up its human, one
+ * concrete feline grievance, and a twist that is not the can opener.
  */
 const LIMIT = 120;
 const OUT_DIR = "/output";
 const OUT_FILE = "entry.txt";
 
 const ENTRY =
-  "Sorry I'm late — Dave called 26 degrees 'ambient', and I filed a " +
-  "climate complaint with HR before I could sit down.";
+  "You keep the food coming, but the bathroom door stays shut and you " +
+  "sleep through my 3am zoomies. Probation, human.";
 
 function assertNonEmpty(text: string): void {
   if (text.trim().length === 0) {
