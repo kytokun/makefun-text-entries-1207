@@ -8,9 +8,9 @@ One text answer per make.fun bounty. `main.ts` writes it to `/output/entry.txt`.
 
 ## Entry
 
-One sentence, one office ritual: a team-building trust fall where the only
-colleague paying attention is the AI notetaker, which catches the fall and
-then books a follow-up to critique the form. Under 200 characters.
+One sentence, one office ritual: a team-building trust fall that the AI
+notetaker catches, before booking a follow-up to review the landing's action
+items. Under 200 characters.
 
 ```sh
 npx -y tsx main.ts

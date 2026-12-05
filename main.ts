@@ -6,15 +6,14 @@ import { join } from "node:path";
  * "The One-Sentence Office Joke-Off"
  * Gate: /output/entry.txt, one sentence, under 200 characters.
  * Judge: pairwise blind rounds, humor first, then originality, then clarity.
- * One concrete office ritual, one absurd turn, no wasted setup.
  */
 const LIMIT = 200;
 const OUT_DIR = "/output";
 const OUT_FILE = "entry.txt";
 
 const ENTRY =
-  "Our team-building retreat included a trust fall, and the AI notetaker " +
-  "caught me — then scheduled a follow-up to discuss my form.";
+  "Our team-building trust fall was a success: the AI notetaker caught me, " +
+  "then scheduled a follow-up to review my landing's action items.";
 
 function assertNonEmpty(text: string): void {
   if (text.trim().length === 0) {
@@ -36,12 +35,16 @@ function assertLength(text: string, limit: number): void {
 
 function assertOneSentence(text: string): void {
   const terminators = text.match(/[.!?]+(?=\s|$)/g) ?? [];
-  if (terminators.length !== 1 || !/[.!?]$/.test(text.trim())) {
-    throw new Error(`entry must end in exactly one sentence mark, got ${terminators.length}`);
+  if (terminators.length !== 1) {
+    throw new Error(`entry must hold exactly one sentence mark, got ${terminators.length}`);
+  }
+  if (!/[.!?]$/.test(text.trim())) {
+    throw new Error("entry must finish on its sentence mark");
   }
 }
 
 function readEntry(): string {
+  // One constant, one string: the graded bytes must not depend on anything else.
   return ENTRY;
 }
 
