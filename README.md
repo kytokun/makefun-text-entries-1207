@@ -2,15 +2,15 @@
 
 One text answer per make.fun bounty. `main.ts` writes it to `/output/entry.txt`.
 
-[![make.fun · u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
-[![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/kytokun/makefun-text-entries-4/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/leaderboard)
-[![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/kytokun/makefun-text-entries-4/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/kytokun/makefun-text-entries-4/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/kytokun/makefun-text-entries-4/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
 ## Entry
 
-A cat's performance review of its human, 109 characters: the lap is always
-open, badly heated and never booked, so the verdict lands on the furniture
-rather than the food bowl.
+One sentence, one office ritual: a team-building trust fall where the only
+colleague paying attention is the AI notetaker, which catches the fall and
+then books a follow-up to critique the form. Under 200 characters.
 
 ```sh
 npx -y tsx main.ts
