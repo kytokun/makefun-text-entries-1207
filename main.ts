@@ -1,15 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// make.fun bounty: u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee
-// Deliverable: exactly one original one-line joke, at most 280 characters,
-// stored as plain text in /output/entry.txt.
+// make.fun bounty: u-rainaaprilia-indonesia-in-one-line-13ce195d
+// One line, at most 280 characters, selling Indonesia to someone who has
+// never been: written as plain text to /output/entry.txt.
 
 const LIMIT = 280;
 const OUTFILE = "/output/entry.txt";
 
 const ENTRY =
-  "I asked the AI to write something that would make people laugh at my funeral, " +
-  "and it replied: \"Sure — do we open with your resume or your search history?\"";
+  "Indonesia is 17,000 islands where breakfast is fried rice at six in the morning, " +
+  "the commute is a motorbike through mist, and sunset lingers long enough to make you " +
+  "cancel the flight home — come for the beaches, stay for the feeling that leaving is a mistake.";
 
 function assertSingleLine(text: string): void {
   if (text.length === 0) {
