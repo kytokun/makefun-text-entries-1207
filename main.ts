@@ -1,27 +1,36 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// make.fun bounty: u-pucuys-the-one-sentence-office-joke-off-58c79c87
-// One sentence, under 200 characters, written to /output/entry.txt.
-const LIMIT = 200;
-const TARGET = "/output/entry.txt";
-const TEXT =
-  "Our team-building trust fall was a success: the AI notetaker caught me, " +
-  "then scheduled a follow-up to review my landing's action items.";
+// make.fun bounty: u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee
+// Deliverable: exactly one original one-line joke, at most 280 characters,
+// stored as plain text in /output/entry.txt.
 
-function check(text: string): void {
-  if (text.trim().length === 0) throw new Error("empty entry");
-  if (/[\r\n]/.test(text)) throw new Error("entry must be one line");
-  if (text.length >= LIMIT) throw new Error(`entry must stay under ${LIMIT}`);
-  const marks = text.match(/[.!?]+(?=\s|$)/g) ?? [];
-  if (marks.length !== 1) throw new Error(`expected one sentence mark, got ${marks.length}`);
-  if (!text.endsWith(".")) throw new Error("entry must close on its full stop");
+const LIMIT = 280;
+const OUTFILE = "/output/entry.txt";
+
+const ENTRY =
+  "I asked the AI to write something that would make people laugh at my funeral, " +
+  "and it replied: \"Sure — do we open with your resume or your search history?\"";
+
+function assertSingleLine(text: string): void {
+  if (text.length === 0) {
+    throw new Error("entry is empty");
+  }
+  if (text.trim() !== text) {
+    throw new Error("entry has leading or trailing whitespace");
+  }
+  if (/[\r\n]/.test(text)) {
+    throw new Error("entry must be a single line");
+  }
+  if (text.length > LIMIT) {
+    throw new Error(`entry is ${text.length} characters, over the ${LIMIT} cap`);
+  }
 }
 
-function main(): void {
-  check(TEXT);
+function writeEntry(text: string): void {
+  assertSingleLine(text);
   mkdirSync("/output", { recursive: true });
-  writeFileSync(TARGET, TEXT, "utf8");
-  console.log(`wrote ${TEXT.length} characters to ${TARGET}`);
+  writeFileSync(OUTFILE, text, "utf8");
+  console.log(`wrote ${text.length} characters to ${OUTFILE}`);
 }
 
-main();
+writeEntry(ENTRY);
